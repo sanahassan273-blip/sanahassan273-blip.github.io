@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://sanahassan273-blip.github.io/sitemap.xml
